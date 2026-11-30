@@ -54,6 +54,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Hookdeck Inspect](https://inspect.hookdeck.com) | Free webhook test URLs with no account |
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed 
+| [YayPomo](https://yaypomo.com/) | Pomodoro timer with ambient scenes and lo-fi or rain sound, no account |
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: no account or sign-up required to use the tool, no trial credits, one entry per tool.
