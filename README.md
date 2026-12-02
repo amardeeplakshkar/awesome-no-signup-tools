@@ -56,6 +56,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed 
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
+| [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly — no sign-up, nothing to install |
 
 ## Contributing
 
