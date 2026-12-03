@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-29-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-31-orange.svg)]()
 
 > A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
 
@@ -56,7 +56,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed 
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
-| [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly — no sign-up, nothing to install |
+| [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly -  no sign-up, nothing to install |
 | [Agent Desk](https://yellowstake.com/tools/agent-desk) | Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law. |
 
 ## Contributing
