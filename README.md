@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-31-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-34-orange.svg)]()
 
 > A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
 
@@ -28,7 +28,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [YouTube Banner Lab](https://antoniocamerino.com/en/youtube-banner-lab) | YouTube banner maker with mobile, desktop and TV safe-area previews and local export, free with no signup or watermark |
 | [Remove Silence](https://removesilence.app) | Removes pauses from audio and video in your browser with nothing uploaded - free for recordings up to 3 minutes, no account |
 | [Olumino](https://olumino.app/) | Browser flashcards and notes with FSRS spaced repetition - free without an account |
- | [ClipKing.pro](https://clipking.pro/trim-video) | Trim videos in your browser - no upload, no sign-up, no watermark  |
+ | [guitarist.tools](https://guitarist.tools) | Free open-source guitar practice studio with tab editing, stem separation and amp rigs in the browser |
+| [BitsWorkbench](https://bitsworkbench.org/) | Free classroom coding workbench for Blocks and Python with no logins |
+| [ClipKing.pro](https://clipking.pro/trim-video) | Trim videos in your browser - no upload, no sign-up, no watermark  |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -57,6 +59,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed 
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
 | [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly -  no sign-up, nothing to install |
+| [Digit Foundry Tools](https://digitfoundry.co.uk/tools/) | Free browser SEO and website checker tools with no sign-up |
 | [Agent Desk](https://yellowstake.com/tools/agent-desk) | Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law. |
 
 ## Contributing
