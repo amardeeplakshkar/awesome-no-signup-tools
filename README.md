@@ -56,6 +56,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed 
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
+| [Agent Desk](https://yellowstake.com/tools/agent-desk) | Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law. |
 
 ## Contributing
 
