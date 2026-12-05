@@ -62,6 +62,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly -  no sign-up, nothing to install |
 | [Digit Foundry Tools](https://digitfoundry.co.uk/tools/) | Free browser SEO and website checker tools with no sign-up |
 | [Agent Desk](https://yellowstake.com/tools/agent-desk) | Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law. |
+| [CSV Import Duplicate Header Check](https://kit.chcbz.net/tools/csv-import-header-collision-review/) | Find duplicate and blank CSV column names in the browser and export column positions without values. |
 
 ## Contributing
 
