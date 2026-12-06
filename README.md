@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-37-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-38-orange.svg)]()
 
 > A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
 
@@ -45,6 +45,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Convertio](https://convertio.co/) | Convert files without installing software |
 | [EZGif](https://ezgif.com/) | Make, crop, resize animated GIFs |
 | [TinyWow](https://tinywow.com/) | Free PDF, image, video tools |
+| [CiteFolio](https://cite.alloymemo.com/tools/bibtex-to-obsidian) | Convert BibTeX records into Obsidian literature notes in the browser with no sign-up |
 
 ## Quick Utilities
 | Tool | What it does |
