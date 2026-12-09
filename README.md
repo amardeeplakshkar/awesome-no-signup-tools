@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-40-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-41-orange.svg)]()
 
 > A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
 
@@ -67,6 +67,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Agent Desk](https://yellowstake.com/tools/agent-desk) | Checks if a US insurance lead can be called, autodialed or texted now, citing TCPA and state law. |
 | [CSV Import Duplicate Header Check](https://kit.chcbz.net/tools/csv-import-header-collision-review/) | Find duplicate and blank CSV column names in the browser and export column positions without values. |
 | [How Attractive Am I](https://howattractiveami.org/) | Rates a face out of ten from facial proportions, no sign-up |
+| [analyser.dev](https://analyser.dev) | Check any page for speed, SEO and AI-search readiness and get scores plus the top fixes, free with no account. |
 
 ## Contributing
 
