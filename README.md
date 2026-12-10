@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-45-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-46-orange.svg)]()
 
 > A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
 
@@ -33,6 +33,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [ClipKing.pro](https://clipking.pro/trim-video) | Trim videos in your browser - no upload, no sign-up, no watermark  |
 | [Billsmith](https://billsmith.app/) | Make an invoice, estimate or receipt in the browser and download it as PDF or Word, no account |
 | [Hannes Free Music Tools](https://hannes-software.com/tools/) | Eight browser music tools with MIDI and SVG export and no account |
+| [Slatebox](https://slatebox.com/) | Free open-source team canvas for diagrams, mind maps and presentations - guests join and edit without an account |
 
 ## Convert and Fix
 | Tool | What it does |
