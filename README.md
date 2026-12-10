@@ -46,6 +46,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [EZGif](https://ezgif.com/) | Make, crop, resize animated GIFs |
 | [TinyWow](https://tinywow.com/) | Free PDF, image, video tools |
 | [CiteFolio](https://cite.alloymemo.com/tools/bibtex-to-obsidian) | Convert BibTeX records into Obsidian literature notes in the browser with no sign-up |
+| [Photo Tool Shed WebP to PNG](https://phototoolshed.com/webp-to-png/) | Convert WebP images to PNG in the browser without uploading them. |
 
 ## Quick Utilities
 | Tool | What it does |
