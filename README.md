@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-41-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-43-orange.svg)]()
 
 > A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
 
@@ -69,6 +69,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [How Attractive Am I](https://howattractiveami.org/) | Rates a face out of ten from facial proportions, no sign-up |
 | [analyser.dev](https://analyser.dev) | Check any page for speed, SEO and AI-search readiness and get scores plus the top fixes, free with no account. |
 | [Device Tool Shed Dead Pixel Test](https://devicetoolshed.com/dead-pixel-test/) | Display solid colors to check a screen for dead or stuck pixels. |
+| [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) | Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG. |
+| [Hyperliquid Whale Radar](https://zerobox.fastmesh.dev/app/whale-copy-radar) | Track live Hyperliquid Mainnet top-PnL whales, open perp positions and proportional mirror position sizes in the browser with no sign-up |
 
 ## Contributing
 
