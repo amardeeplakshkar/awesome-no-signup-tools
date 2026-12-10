@@ -68,6 +68,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [CSV Import Duplicate Header Check](https://kit.chcbz.net/tools/csv-import-header-collision-review/) | Find duplicate and blank CSV column names in the browser and export column positions without values. |
 | [How Attractive Am I](https://howattractiveami.org/) | Rates a face out of ten from facial proportions, no sign-up |
 | [analyser.dev](https://analyser.dev) | Check any page for speed, SEO and AI-search readiness and get scores plus the top fixes, free with no account. |
+| [Device Tool Shed Dead Pixel Test](https://devicetoolshed.com/dead-pixel-test/) | Display solid colors to check a screen for dead or stuck pixels. |
 | [Seller Tool Shed Barcode Generator](https://sellertoolshed.com/barcode-generator/) | Generate Code 128, UPC and EAN barcodes in the browser and export them as SVG or PNG. |
 | [Hyperliquid Whale Radar](https://zerobox.fastmesh.dev/app/whale-copy-radar) | Track live Hyperliquid Mainnet top-PnL whales, open perp positions and proportional mirror position sizes in the browser with no sign-up |
 
