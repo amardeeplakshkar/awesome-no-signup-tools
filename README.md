@@ -31,6 +31,7 @@ Everyone hates creating an account just to convert a file or remove a background
  | [guitarist.tools](https://guitarist.tools) | Free open-source guitar practice studio with tab editing, stem separation and amp rigs in the browser |
 | [BitsWorkbench](https://bitsworkbench.org/) | Free classroom coding workbench for Blocks and Python with no logins |
 | [ClipKing.pro](https://clipking.pro/trim-video) | Trim videos in your browser - no upload, no sign-up, no watermark  |
+| [Doc Tool Shed purchase order](https://doctoolshed.com/purchase-order/) | Prepare a purchase order with supplier details and item quantities in the browser without signing up. |
 | [Billsmith](https://billsmith.app/) | Make an invoice, estimate or receipt in the browser and download it as PDF or Word, no account |
 | [Hannes Free Music Tools](https://hannes-software.com/tools/) | Eight browser music tools with MIDI and SVG export and no account |
 | [Slatebox](https://slatebox.com/) | Free open-source team canvas for diagrams, mind maps and presentations - guests join and edit without an account |
