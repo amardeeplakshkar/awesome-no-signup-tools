@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-49-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-50-orange.svg)]()
 
 > A curated list of tools you can use instantly - no account, no sign-up, no credit card. One line per entry.
 
@@ -77,6 +77,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Hyperliquid Whale Radar](https://zerobox.fastmesh.dev/app/whale-copy-radar) | Track live Hyperliquid Mainnet top-PnL whales, open perp positions and proportional mirror position sizes in the browser with no sign-up |
 | [QR Code Shed](https://qrcodeshed.com/qr-code-scanner/) | Read the contents of a QR code from a saved image or camera without an account. |
 | [List Randomizer](https://list-randomizer.org) | Shuffle lists, pick winners with alternates and make even groups in the browser, no account |
+| [AutoCat Dev Tools](https://autocatsol.com/dev/) | 32 developer utilities that run in the tab - JSON format, JWT decode, cron next runs, PDF merge, diff, regex - nothing uploaded, no account |
 
 ## Contributing
 
