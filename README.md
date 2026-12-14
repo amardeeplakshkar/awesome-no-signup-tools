@@ -83,6 +83,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Sortpair](https://sortpair.com/) | Rank any list by picking between two options at a time, free with no account |
 | [PaneTool](https://panetool.com) | 228 free browser tools for images, video, timers and dev tasks that run locally with no account or uploads |
 | [DigiPocket Tools](https://digipockettools.com/) | 91 free browser tools and calculators that run on your device - no sign-up, no account, no usage limit |
+| [MuseTool](https://musetool.online) | 1,055 free online tools - calculators, converters, SEO, image and text tools that run in your browser, no sign-up |
 
 ## Contributing
 
