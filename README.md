@@ -43,6 +43,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [HotTakeChart](https://hottakechart.com) | Turn any topic into a 2x2 quadrant chart and export it as a HD PNG or animated short video, free with no sign-up | |
 | [ToHD](https://tohd.video/) | Free AI video upscaler that runs in your browser with no upload, no sign-up and no watermark |
 | [OnionSketch](https://onionsketch.com/) | Free 2D hand-drawn animation maker in the browser with onion skin and GIF or MP4 export, no account needed |
+| [SnapShrink](https://snapshrink-tools.pages.dev/) | 177 free browser-only image tools: compress to a target KB, convert, resize, crop, 300/600 DPI passport and visa photos, and Shopify, Etsy, Amazon and Naver SmartStore product photo presets - no upload, no sign-up |
 
 ## Convert and Fix
 | Tool | What it does |
