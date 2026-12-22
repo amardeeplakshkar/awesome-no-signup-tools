@@ -11,7 +11,7 @@ Everyone hates creating an account just to convert a file or remove a background
 
 ## Contents
 - [Edit and Create](#edit-and-create) (25)
-- [Convert and Fix](#convert-and-fix) (18)
+- [Convert and Fix](#convert-and-fix) (19)
 - [Quick Utilities](#quick-utilities) (78)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -54,6 +54,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PDF24 Tools](https://tools.pdf24.org/) | Merge, split and convert PDFs for free |
 | [FreeWebApp PDF Signature Checker](https://freewebapp.pages.dev/pdf-signature-checker) | Verify PDF digital signatures and inspect signature details in the browser, no account |
 | [iLovePDF](https://www.ilovepdf.com/) | Merge, split, compress PDFs free |
+| [CompressPDF.dev](https://compresspdf.dev/) | Compress PDFs locally in your browser, files never leave your device, no account |
 | [CloudConvert](https://cloudconvert.com/) | Convert 200+ file formats online |
 | [Convertio](https://convertio.co/) | Convert files without installing software |
 | [EZGif](https://ezgif.com/) | Make, crop, resize animated GIFs |
