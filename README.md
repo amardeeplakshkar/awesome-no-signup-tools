@@ -48,6 +48,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Tablefern](https://tablefern.com/) | Free wedding seating chart planner with round, long and head tables, keep-apart rules, Excel/CSV import and printable charts and place cards, no sign-up, guest list stays in the browser |
 | [PolicyMint](https://policymint.pages.dev/) | Generate GDPR/CCPA privacy policies, terms of service, cookie notices and GDPR DPAs locally in the browser with HTML, Markdown and PDF export, no sign-up |
 | [CutPath Stencil Maker](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/) | Type text or drop a picture, adds the bridges that hold loose middles in place and saves an SVG or DXF in inches, free with no sign-up |
+| [ProjectionMaps Studio](https://projectionmaps.com/) | Fit pictures and video to a wall, box or house front for projection mapping and export a silent MP4, free in the browser with no sign-up |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -176,6 +177,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [LittleTool](https://littletool.com/) | Free browser-local tools for fiction and web serial authors - prose revision, word count, AO3 formatting, LitRPG calculators and name generators, no sign-up |
 | [efifi](https://efifi.com/) | Compare 2026 US after-tax yields of ETFs, T-bills and savings by state, income and filing status, no sign-up |
 | [SoundTestHQ Audio Quality Test](https://soundtesthq.com/audio-quality-test) | Inspect local WAV, FLAC, and MP3 files in browser RAM for peak dBFS, clipping, and 4096-pt FFT spectral cutoff (plus a blind A/B listening quiz) - no upload, no sign-up |
+| [RedactMint](https://redactmint.pages.dev/) | Redact emails, API keys, JWTs, credit cards, SSNs, logs and CSVs before pasting into ChatGPT or Claude, with local reversible restore - 100% in-browser, zero uploads, no sign-up |
+| [BuildingPermitAgent](https://buildingpermitagent.com/) | Plan review comment response template and a CSV checker that finds blank replies before a building permit resubmittal, no sign-up |
 
 ## Related Lists
 
