@@ -183,6 +183,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Firecrawl Keyless](https://www.firecrawl.dev/) | Search, scrape and interact with the web with no API key or account, free within a daily per-IP cap |
 | [MamaTool](https://mamatool.com/) | 50+ free browser tools for JSON, QR codes, passwords, PDFs and calculators, no sign-up, no daily limits, nothing uploaded |
 | [500ToolBox](https://www.500toolbox.com/) | 500+ free online tools for PDFs, images, video, text and developers, no sign-up, most run in the browser |
+| [Online Ctrl+H](https://ctrlh.pages.dev/) |  Find and replace text in bulk with regex, match case and whole word, entirely in your browser, no account 
 
 ## Related Lists
 
