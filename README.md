@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-160)]()
+[![Entries](https://img.shields.io/badge/entries-163)]()
 
-> No sign-up tools: 160 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 163 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 160 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 163 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (30)
 - [Convert and Fix](#convert-and-fix) (22)
-- [Quick Utilities](#quick-utilities) (108)
+- [Quick Utilities](#quick-utilities) (111)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -189,6 +189,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [500ToolBox](https://www.500toolbox.com/) | 500+ free online tools for PDFs, images, video, text and developers, no sign-up, most run in the browser |
 | [RichSignal Futures Calculator](https://richsignal-kr.github.io/futures-calc/en/) | Free browser calculator for futures position sizing, estimated liquidation price, average entry and expectancy, no signup |
 | [Online Ctrl+H](https://ctrlh.pages.dev/) | Find and replace text in bulk with regex, match case and whole word, entirely in your browser, no account, no sign-up | 
+| [ToolBoro](https://www.toolboro.com) | 15 free client-side calculators and micro-tools for finance, health, text and developers, no sign-up, nothing uploaded |
+| [FreeToolZones](https://freetoolzones.com/) | 500 free browser tools for images, PDFs, text and calculators across 25 categories, no sign-up, no watermark |
+| [UtilOrb](https://utilorb.vercel.app/) | 55 free browser tools for PDFs, images, text and developers that run on your device, no sign-up, no uploads, no daily caps |
 
 ## Related Lists
 
