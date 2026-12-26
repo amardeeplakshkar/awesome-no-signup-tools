@@ -74,6 +74,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | Convert SubRip (.srt) and WebVTT (.vtt) subtitles both ways, shift cue timestamps in milliseconds, auto-time plain scripts, extract HTML transcripts and plan WCAG 2.2 audio-description pauses in the browser, no sign-up |
 | [CarveRelief Lithophane Maker](https://carverelief.com/tools/lithophane-maker) | Turn a photo into a flat or curved lithophane and download the STL for 3D printing |
 | [Madosuite](https://madosuite.com) | 372 free file tools for PDF, images, video and Office that run in your browser, nothing uploaded, no sign-up |
+| [Filenoodle](https://filenoodle.com/) | Free browser-based PDF, image and everyday tools that process files locally, with no account and no ads |
+
 
 ## Quick Utilities
 | Tool | What it does |
