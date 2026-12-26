@@ -192,6 +192,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [ToolBoro](https://www.toolboro.com) | 15 free client-side calculators and micro-tools for finance, health, text and developers, no sign-up, nothing uploaded |
 | [FreeToolZones](https://freetoolzones.com/) | 500 free browser tools for images, PDFs, text and calculators across 25 categories, no sign-up, no watermark |
 | [UtilOrb](https://utilorb.vercel.app/) | 55 free browser tools for PDFs, images, text and developers that run on your device, no sign-up, no uploads, no daily caps |
+| [BuzzerDeck Printable Trivia Answer Sheet](https://buzzerdeck.com/printable-trivia-answer-sheet) | Generate ink-saving US Letter and A4 team answer sheets and 16-team host score grids with instant PDF print or standalone HTML download, no account required. |
 
 ## Related Lists
 
