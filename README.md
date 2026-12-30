@@ -89,6 +89,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Devopics CSV to Excel](https://devopics.com/tools/csv-to-excel/) | Convert CSV to XLSX locally in the browser while preserving leading zeros and 16-digit IDs as text and neutralizing spreadsheet formulas, no sign-up |
 | [ImgAI Video to GIF](https://imgai.ai/video-to-gif) | Trim up to 12 seconds of MP4, MOV or WebM into a looping GIF and preview its size in the browser, without an upload or account. |
 | [TranscriptWorks](https://transcriptworks.com/subtitle-converter) | Free online subtitle converter for SRT, VTT, ASS, SBV, SUB, SMI, TTML, SCC, STL and more, with no sign-up. |
+| [TRAQX Spreadsheet Splitter](https://traqxsoftware.com/split-excel-by-column) | Split an Excel or CSV file into a separate file for each customer, region or other value in a column, in the browser with no upload or sign-up |
 
 
 ## Quick Utilities
