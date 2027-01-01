@@ -94,6 +94,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Zetrenoid](https://zetrenoid.com/) | Clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no account needed |
 | [Devopics CSV to Excel](https://devopics.com/tools/csv-to-excel/) | Convert CSV to XLSX locally in the browser while preserving leading zeros and 16-digit IDs as text and neutralizing spreadsheet formulas, no sign-up |
 | [ImgAI Video to GIF](https://imgai.ai/video-to-gif) | Trim up to 12 seconds of MP4, MOV or WebM into a looping GIF and preview its size in the browser, without an upload or account. |
+| [ExactGIF](https://exactgif.com/) | Set a GIF file size limit in KB or MB, lock the settings to keep and convert a video locally without signing up. |
 | [TranscriptWorks](https://transcriptworks.com/subtitle-converter) | Free online subtitle converter for SRT, VTT, ASS, SBV, SUB, SMI, TTML, SCC, STL and more, with no sign-up. |
 
 
