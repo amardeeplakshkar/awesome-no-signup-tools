@@ -65,6 +65,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [ThumbGlance](https://thumbglance.com) | Preview a YouTube thumbnail in six layouts, resize or crop it to 1280x720 and pixelate parts, all locally in the browser with no account or upload | |
 | [PaperKit](https://www.trypaperkit.com/) | 31 free PDF and photo tools that run in your browser - merge, split, compress, sign and OCR PDFs, no account, no watermark, no daily limit |
 | [Serial Label Sheet](https://excel-serial-rows.lihaopeng94.chatgpt.site/#label-example) | Make two batches of up to 20 numbered labels each. Keep leading zeros in A4 PDF and Excel downloads. Chinese interface |
+| [DSH Explore](https://dshapp.ai/templates?lang=en) | Try interactive examples and copy a prompt with a test for your own game, poster or 3D scene. |
 
 ## Convert and Fix
 | Tool | What it does |
