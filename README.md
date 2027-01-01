@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-218)]()
+[![Entries](https://img.shields.io/badge/entries-221)]()
 
-> No sign-up tools: 218 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 221 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 218 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 221 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (45)
 - [Convert and Fix](#convert-and-fix) (26)
-- [Quick Utilities](#quick-utilities) (147)
+- [Quick Utilities](#quick-utilities) (150)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -232,6 +232,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [/slashutils](https://slashutils.com) | 70+ free browser tools for PDFs, finance, dev secrets and documents that run 100% locally, no sign-up, no uploads, works offline |
 | [WithCalculator](https://withcalculator.com/) | Free browser calculators for 3D print cost, filament length, selling price and clay shrinkage, with no sign-up |
 | [Vectra Games](https://vectragames.com/) | Play 12+ free 3D WebGL browser driving, physics sandbox and arcade games instantly on desktop or mobile with no sign-up and nothing to install |
+| [Highvale](https://highvalegame.com/) | Drive 24 unlocked cars across an open-world 3D WebGL mountain valley in your browser with 11 fast-travel landmarks and a 69 MB lightweight mode, free with no sign-up |
 | [SameAgeAlive](https://sameagealive.com/) | Check how many people from your birth cohort are still alive today, your 366-day birthday rarity and global age percentile locally in the browser using UN WPP 2024 data, no sign-up |
 | [WattageGuide](https://wattageguide.com/) | Calculate simultaneous running watts and NEC motor starting surge watts across 66 household and jobsite appliances to size a generator in the browser, no sign-up |
 | [Kriptano Password Strength Checker](https://kriptano.com/en/password-strength-checker/) | Check a password's strength, crack time and whether it appears in 1B+ leaked passwords, all in your browser with nothing sent, free with no sign-up |
@@ -249,6 +250,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Is my site down? (BizGoat)](https://bizgoat.io/tools/is-my-site-down) | Check if a website is down for everyone or just you, with response time and the error if it fails, no account |
 | [MartLLM AI Cost Calculator](https://martllm.com/cost-calculator) | Work out what AI video, image, music or voice generation costs through an API: pick the model, resolution, length and number of clips and see the total at today's price, in the browser with no sign-up |
 | [Link Preview Checker by Quuu Promote](https://quuupromote.co/tools/link-preview-checker) | Paste an article's address to see roughly how its link looks on LinkedIn, X, Facebook and Bluesky, and what to fix, no sign-up |
+| [AtoZ Tools](https://atoztool.org) | 646 free browser tools - PDF, images, JSON, calculators and more, no sign-up, no uploads, no watermarks |
+| [Velora Tools](https://veloratools.dpdns.org) | 93 free browser tools for email, business, developers and everyday tasks, no sign-up, nothing uploaded |
+| [Berryzo](https://berryzo.com) | 407 free browser tools for PDF, images, calculators, converters and developers, files stay on your device, no sign-up |
 
 ## Related Lists
 
