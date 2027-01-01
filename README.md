@@ -232,6 +232,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [/slashutils](https://slashutils.com) | 70+ free browser tools for PDFs, finance, dev secrets and documents that run 100% locally, no sign-up, no uploads, works offline |
 | [WithCalculator](https://withcalculator.com/) | Free browser calculators for 3D print cost, filament length, selling price and clay shrinkage, with no sign-up |
 | [Vectra Games](https://vectragames.com/) | Play 12+ free 3D WebGL browser driving, physics sandbox and arcade games instantly on desktop or mobile with no sign-up and nothing to install |
+| [Highvale](https://highvalegame.com/) | Drive 24 unlocked cars across an open-world 3D WebGL mountain valley in your browser with 11 fast-travel landmarks and a 69 MB lightweight mode, free with no sign-up |
 | [SameAgeAlive](https://sameagealive.com/) | Check how many people from your birth cohort are still alive today, your 366-day birthday rarity and global age percentile locally in the browser using UN WPP 2024 data, no sign-up |
 | [WattageGuide](https://wattageguide.com/) | Calculate simultaneous running watts and NEC motor starting surge watts across 66 household and jobsite appliances to size a generator in the browser, no sign-up |
 | [Kriptano Password Strength Checker](https://kriptano.com/en/password-strength-checker/) | Check a password's strength, crack time and whether it appears in 1B+ leaked passwords, all in your browser with nothing sent, free with no sign-up |
