@@ -249,6 +249,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Cross Stitch Fabric Calculator (Pixelnit)](https://pixelnit.com/cross-stitch-fabric-calculator) | Calculate cut fabric size with margins for Aida (11-22 ct) and Linen/Evenweave (25-40 ct over 1 or 2), with a visual diagram and needle guide, free with no sign-up | 
 | [Is my site down? (BizGoat)](https://bizgoat.io/tools/is-my-site-down) | Check if a website is down for everyone or just you, with response time and the error if it fails, no account |
 | [MartLLM AI Cost Calculator](https://martllm.com/cost-calculator) | Work out what AI video, image, music or voice generation costs through an API: pick the model, resolution, length and number of clips and see the total at today's price, in the browser with no sign-up |
+| [Link Preview Checker by Quuu Promote](https://quuupromote.co/tools/link-preview-checker) | Paste an article's address to see roughly how its link looks on LinkedIn, X, Facebook and Bluesky, and what to fix, no sign-up |
 | [AtoZ Tools](https://atoztool.org) | 646 free browser tools - PDF, images, JSON, calculators and more, no sign-up, no uploads, no watermarks |
 | [Velora Tools](https://veloratools.dpdns.org) | 93 free browser tools for email, business, developers and everyday tasks, no sign-up, nothing uploaded |
 | [Berryzo](https://berryzo.com) | 407 free browser tools for PDF, images, calculators, converters and developers, files stay on your device, no sign-up |
