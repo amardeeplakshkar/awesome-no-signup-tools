@@ -64,7 +64,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PayAppCheck](https://payappcheck.com/tools/g703-checker) | Fill in a US construction pay application (G702/G703-style) in the browser, get the retainage and totals worked out, and download it as a PDF or Excel file, no account
 | [ThumbGlance](https://thumbglance.com) | Preview a YouTube thumbnail in six layouts, resize or crop it to 1280x720 and pixelate parts, all locally in the browser with no account or upload | |
 | [PaperKit](https://www.trypaperkit.com/) | 31 free PDF and photo tools that run in your browser - merge, split, compress, sign and OCR PDFs, no account, no watermark, no daily limit |
-| [Serial Label Sheet](https://excel-serial-rows.lihaopeng94.chatgpt.site/#label-example) | Make two batches of up to 20 numbered labels each. Keep leading zeros in A4 PDF and Excel downloads. Chinese interface |
+| [Serial Label Sheet](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=tagpaper) | Make two batches of up to 20 numbered labels each, keeping leading zeros in free A4 PDF and Excel downloads. |
 
 ## Convert and Fix
 | Tool | What it does |
