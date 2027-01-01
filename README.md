@@ -254,6 +254,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [AtoZ Tools](https://atoztool.org) | 646 free browser tools - PDF, images, JSON, calculators and more, no sign-up, no uploads, no watermarks |
 | [Velora Tools](https://veloratools.dpdns.org) | 93 free browser tools for email, business, developers and everyday tasks, no sign-up, nothing uploaded |
 | [Berryzo](https://berryzo.com) | 407 free browser tools for PDF, images, calculators, converters and developers, files stay on your device, no sign-up |
+| [iCloud Photo Batch Planner](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=join) | Enter two counts to see how many photos and videos to select next on iCloud.com. Chinese interface |
 
 ## Related Lists
 
