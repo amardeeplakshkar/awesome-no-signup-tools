@@ -195,6 +195,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Commission Split Calculator](https://realtorsmatch.com/real-estate-commission-split-calculator) | See what a US real estate agent keeps from one closing after the broker split, cap, referral fee and transaction fee, no  sign-up |
 | [Brisk Atlas](https://briskatlas.com/) | Free supplier scorecard and vendor comparison matrix with weighted criteria, pass/fail must-have gates, weight breakpoint analysis and Excel/CSV templates, no sign-up |
 | [SmallCalculators](https://smallcalculators.com/) | 114 free calculators and tools for money, time, text, images and PDFs, no sign-up, runs in your browser |
+| [Resistor Color Code Calculator](https://solderingpracticekit.com/tools/resistor-color-code-calculator) | Pick the bands on a 4- or 5-band resistor to read its value and tolerance, no sign-up |
 | [Freetools](https://freetools.anwaardigital.com/) | 129 free browser tools for PDF, image, text and SEO, no sign-up, files stay in your browser |
 | [Toolblip](https://toolblip.com/) | 440 free tools in your browser, JSON, Base64, QR codes and more, no sign-up, nothing uploaded |
 | [PokerEFX](https://pokerefx.com/en/) | Free tournament poker study tools: preflop and push/fold charts, hand simulator, replayer, and equity, ICM and pot odds calculators, no sign-up, no real-money play |
