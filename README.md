@@ -12,7 +12,7 @@ Everyone hates creating an account just to convert a file or remove a background
 ## Contents
 - [Edit and Create](#edit-and-create) (45)
 - [Convert and Fix](#convert-and-fix) (27)
-- [Quick Utilities](#quick-utilities) (153)
+- [Quick Utilities](#quick-utilities) (154)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -255,6 +255,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Velora Tools](https://veloratools.dpdns.org) | 93 free browser tools for email, business, developers and everyday tasks, no sign-up, nothing uploaded |
 | [Berryzo](https://berryzo.com) | 407 free browser tools for PDF, images, calculators, converters and developers, files stay on your device, no sign-up |
 | [iCloud Photo Batch Planner](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=join) | Enter two counts to see how many photos and videos to select next on iCloud.com. Chinese interface |
+| [Rank Everything Bracket Maker](https://settlenothing.com/tools/bracket-maker) | Build a tournament bracket for 2 to 256 entries and play it through in the browser, with no account |
 | [Calibration Tracker](https://jarbaslabs.dev/calibration/) | Paste or import an Excel/CSV instrument list and see which gauges are overdue or due for calibration in 30, 60 or 90 days, then export CSV or an .ics calendar, free with no sign-up; the list stays in your browser |
 
 ## Related Lists
