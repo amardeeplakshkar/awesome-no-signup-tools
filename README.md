@@ -76,6 +76,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [FreeWebApp PDF Signature Checker](https://freewebapp.pages.dev/pdf-signature-checker) | Verify PDF digital signatures and inspect signature details in the browser, no account |
 | [iLovePDF](https://www.ilovepdf.com/) | Merge, split, compress PDFs free |
 | [CompressPDF.dev](https://compresspdf.dev/) | Compress PDFs locally in your browser, files never leave your device, no account |
+| [Get Compress PDF to 200KB](https://getcompresspdfto200kb.com/compress-pdf-to-200kb/) | Compress a PDF in the browser toward a 200,000-byte upload limit and preview the result before downloading |
 | [CloudConvert](https://cloudconvert.com/) | Convert 200+ file formats online |
 | [Convertio](https://convertio.co/) | Convert files without installing software |
 | [EZGif](https://ezgif.com/) | Make, crop, resize animated GIFs |
