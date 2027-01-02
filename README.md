@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-231)]()
+[![Entries](https://img.shields.io/badge/entries-234)]()
 
-> No sign-up tools: 231 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 234 tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 231 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 234 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (46)
 - [Convert and Fix](#convert-and-fix) (28)
-- [Quick Utilities](#quick-utilities) (157)
+- [Quick Utilities](#quick-utilities) (160)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -261,6 +261,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [iCloud Photo Batch Planner](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=join) | Enter two counts to see how many photos and videos to select next on iCloud.com. English interface |
 | [Rank Everything Bracket Maker](https://settlenothing.com/tools/bracket-maker) | Build a tournament bracket for 2 to 256 entries and play it through in the browser, with no account |
 | [Calibration Tracker](https://jarbaslabs.dev/calibration/) | Paste or import an Excel/CSV instrument list and see which gauges are overdue or due for calibration in 30, 60 or 90 days, then export CSV or an .ics calendar, free with no sign-up; the list stays in your browser |
+| [HandyUtil](https://handyutil.com/) | 112 free browser tools for JSON, PDF, SEO, DNS and more, no sign-up, nothing uploaded |
+| [Kitforge](https://tools.buildverse.dev/) | 2,000+ free browser tools for PDF, images, text, code and calculations, no sign-up, most run on your device |
+| [ToolGuava](https://toolguava.com/) | 186 free browser tools for PDF, images, text, developers and calculators, no sign-up, no watermark, nothing uploaded |
 
 ## Related Lists
 
