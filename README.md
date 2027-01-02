@@ -64,7 +64,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PayAppCheck](https://payappcheck.com/tools/g703-checker) | Fill in a US construction pay application (G702/G703-style) in the browser, get the retainage and totals worked out, and download it as a PDF or Excel file, no account
 | [ThumbGlance](https://thumbglance.com) | Preview a YouTube thumbnail in six layouts, resize or crop it to 1280x720 and pixelate parts, all locally in the browser with no account or upload | |
 | [PaperKit](https://www.trypaperkit.com/) | 31 free PDF and photo tools that run in your browser - merge, split, compress, sign and OCR PDFs, no account, no watermark, no daily limit |
-| [Serial Label Sheet](https://excel-serial-rows.lihaopeng94.chatgpt.site/#label-example) | Make two batches of up to 20 numbered labels each. Keep leading zeros in A4 PDF and Excel downloads. Chinese interface |
+| [Serial Label Sheet](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=tagpaper#tagpaper) | Make two batches of up to 20 numbered labels each. Keep leading zeros in A4 PDF and Excel downloads. English interface |
 | [DSH Explore](https://dshapp.ai/templates?lang=en) | Try interactive examples and copy a prompt with a test for your own game, poster or 3D scene. |
 
 ## Convert and Fix
@@ -255,7 +255,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [AtoZ Tools](https://atoztool.org) | 646 free browser tools - PDF, images, JSON, calculators and more, no sign-up, no uploads, no watermarks |
 | [Velora Tools](https://veloratools.dpdns.org) | 93 free browser tools for email, business, developers and everyday tasks, no sign-up, nothing uploaded |
 | [Berryzo](https://berryzo.com) | 407 free browser tools for PDF, images, calculators, converters and developers, files stay on your device, no sign-up |
-| [iCloud Photo Batch Planner](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=join) | Enter two counts to see how many photos and videos to select next on iCloud.com. Chinese interface |
+| [iCloud Photo Batch Planner](https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=join) | Enter two counts to see how many photos and videos to select next on iCloud.com. English interface |
 | [Rank Everything Bracket Maker](https://settlenothing.com/tools/bracket-maker) | Build a tournament bracket for 2 to 256 entries and play it through in the browser, with no account |
 | [Calibration Tracker](https://jarbaslabs.dev/calibration/) | Paste or import an Excel/CSV instrument list and see which gauges are overdue or due for calibration in 30, 60 or 90 days, then export CSV or an .ics calendar, free with no sign-up; the list stays in your browser |
 
