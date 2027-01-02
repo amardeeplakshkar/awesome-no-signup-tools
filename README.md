@@ -145,6 +145,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [AllOnDevice](https://allondevice.app/) | 512 free browser tools for PDFs, images, text and data that run entirely on your device - no sign-up, no uploads, no watermarks |
 | [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) | Free eBay fee calculator: final value fee by category on item plus shipping, profit after cost, with Shopify, Poshmark and Mercari calculators included. No sign-up. |
 | [TossFox](https://tossfox.com/) | Scan a QR code to send files, folders or text between two open browsers without an account |
+| [Süresiz QR](https://qr.revoba.net/en/) | Make static QR codes for links, Wi-Fi, contact cards and IBANs in the browser and save them as PNG or SVG, no sign-up |
 | [Clipboard Share](https://www.clipboardapp.org/en/) | Share text and files between a phone and a PC in the browser with no account; devices on the same network land in the same space, others join with a room link or QR code |
 | [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | Compare EU packaging EPR registration and eco-fee costs by country, no sign-up |
 | [US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/) | Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, real fees and a pathway finder tool. |
